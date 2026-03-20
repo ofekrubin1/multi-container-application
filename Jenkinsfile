@@ -4,6 +4,7 @@ node('any') {
     def artifactoryRepo = 'generic-local'
     def timestamp = new Date().format("yyyyMMdd_HHmmss", TimeZone.getTimeZone('GMT+2'))
 
+    def DOCKER_IMAGE = "todos-app"
     def DOCKER_TAG = "${env.BRANCH_NAME}-${env.BUILD_NUMBER}"
 
     stage('Checkout') {
